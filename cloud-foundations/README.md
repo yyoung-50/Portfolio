@@ -1,4 +1,4 @@
-# Cloud and DevOps Launch Pad  
+# Cloud and DevOps Course 
 
 ![Course Banner](cloud-and-devops-launch-pad.png)
 
