@@ -26,3 +26,8 @@
 
 - ▶️ [Watch streaming version](https://drive.google.com/file/d/1bgFWta0fdIdGCvbPgJJqAFYOD50p_WwL/view?usp=drive_link)
 - ⬇️ [Download MP4 from GitHub](wordpress-security-demo.mp4)
+
+### Python Basics (Integers) - **(11 min 03 sec)**
+
+- ▶️ [Watch streaming version](https://drive.google.com/file/d/1aoWvZXC7vhG7-0oQT0t3Vo_dLWFjuHqx/view?usp=sharing)
+- ⬇️ [Download MP4 from GitHub](2-python-integers.mp4)
